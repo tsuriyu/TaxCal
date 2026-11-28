@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//tax-deadline//CN Tax Filing Deadlines//CN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:税费申报与汇算清缴截止日
+X-WR-CALNAME:税费申报截止日
 X-WR-CALDESC:每月税费申报截止日及三项汇算清缴截止日（
  全天事件）
 X-WR-TIMEZONE:Asia/Shanghai
@@ -43,7 +43,7 @@ UID:2026-03-31-iit-business-annual-2026@calendar
 DTSTAMP:20261128T144700Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
-SUMMARY:个人所得税经营所得汇算清缴截止
+SUMMARY:个人所得税-经营所得汇算清缴截止
 DESCRIPTION:2025年度个人所得税经营所得汇算清缴截止，办
  理期为2026年1月1日至3月31日。请确认申报及补退税已完
  成。
@@ -96,7 +96,7 @@ UID:2026-06-30-iit-annual-2026@calendar
 DTSTAMP:20261128T144700Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
-SUMMARY:个人所得税汇算清缴截止
+SUMMARY:个人所得税-综合所得汇算清缴截止
 DESCRIPTION:2025年度个人所得税综合所得汇算清缴截止，办
  理期为2026年3月1日至6月30日。请确认申报、退税或补税
  已完成。
