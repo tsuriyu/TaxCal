@@ -7,7 +7,7 @@
 - **订阅地址**：
 
 ```
-https://tsuriyu.github.io/tax-calendar-cn/tax-deadline.ics
+https://tsuriyu.github.io/TaxCal/tax-deadline.ics
 ```
 
 ---
